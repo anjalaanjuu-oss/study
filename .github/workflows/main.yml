@@ -1,13 +1,6 @@
-name: Use Secret
-
-on: push
-
-jobs:
-  test:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Use API Key
-        run: echo "Secret experiment completed successfully"
-        env:
-          API_KEY: ${{ secrets.API_KEY }}
+- name: Use API Key
+  run: |
+    echo "API key is securely available to this step"
+    echo "Secret length: ${#API_KEY}"
+  env:
+    API_KEY: ${{ secrets.API_KEY }}
