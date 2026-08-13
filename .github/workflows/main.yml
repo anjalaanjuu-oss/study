@@ -8,6 +8,6 @@ jobs:
 
     steps:
       - name: Use API Key
-        run: echo "Secret is being used securely"
+        run: echo "Secret experiment completed successfully"
         env:
           API_KEY: ${{ secrets.API_KEY }}
